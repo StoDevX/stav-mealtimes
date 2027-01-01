@@ -7,23 +7,6 @@
 			],
 			"datasets": [
 				{
-					"label": "Thursday, December 24",
-					"backgroundColor": "rgb(255, 99, 132)",
-					"borderColor": "rgb(255, 99, 132)",
-					"data": []
-				}
-			]
-		},
-		"options": {}
-	},
-	{
-		"type": "line",
-		"data": {
-			"labels": [
-				""
-			],
-			"datasets": [
-				{
 					"label": "Friday, December 25",
 					"backgroundColor": "rgb(255, 99, 132)",
 					"borderColor": "rgb(255, 99, 132)",
@@ -183,6 +166,23 @@
 						26,
 						2
 					]
+				}
+			]
+		},
+		"options": {}
+	},
+	{
+		"type": "line",
+		"data": {
+			"labels": [
+				""
+			],
+			"datasets": [
+				{
+					"label": "Thursday, December 31",
+					"backgroundColor": "rgb(255, 99, 132)",
+					"borderColor": "rgb(255, 99, 132)",
+					"data": []
 				}
 			]
 		},
